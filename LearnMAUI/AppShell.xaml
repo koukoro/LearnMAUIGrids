@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="LearnMAUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:LearnMAUI"
+    Title="LearnMAUI"
+    Shell.FlyoutBehavior="Flyout">
+
+    <FlyoutItem Title="Первое приложение">
+        <Tab>
+            <ShellContent
+                ContentTemplate="{DataTemplate local:MainPage}"
+                Route="MainPage" />
+        </Tab>
+    </FlyoutItem>
+    <FlyoutItem Title="Контейнеры компановки">
+        <Tab>
+            <ShellContent
+                Title="StackLayout"
+                ContentTemplate="{DataTemplate local:Views.ContainerStackLayout}" />
+            <ShellContent
+                Title="HorizontalStackLayout"
+                ContentTemplate="{DataTemplate local:Views.ContainerHorizontalStackLayout}" />
+            <ShellContent
+                Title="VerticalStackLayout"
+                ContentTemplate="{DataTemplate local:Views.ContainerVerticalStackLayout}" />
+            <ShellContent
+                Title="FlexLayout"
+                ContentTemplate="{DataTemplate local:Views.ContainerFlexLayout}" />
+
+            <ShellContent
+                Title="AbsoluteLayout"
+                ContentTemplate="{DataTemplate local:Views.ContainerAbsoluteLayout}" />
+            <ShellContent 
+                Title="Grid"
+                ContentTemplate="{DataTemplate local:Views.ContainerGrid}" />
+            <ShellContent 
+                Title="Компановка через код"
+                ContentTemplate="{DataTemplate local:Views.ContainercCSharp}" />
+        </Tab>
+    </FlyoutItem>
+
+
+</Shell>

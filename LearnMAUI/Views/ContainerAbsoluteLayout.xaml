@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LearnMAUI.Views.ContainerAbsoluteLayout"
+             Title="ContainerAbsoluteLayout">
+    <AbsoluteLayout>
+        <!-- AbsoluteLayout.LayoutBounds="100, 20" - (x,y) -->
+        <Label Text="Первая метка"
+        AbsoluteLayout.LayoutBounds="100, 20"
+        BackgroundColor="blue"></Label>
+        <!-- AbsoluteLayout.LayoutBounds="80, 60, 160, 60" - (x, y, width, height) -->
+        <Label Text="Вторая метка"
+        AbsoluteLayout.LayoutBounds="80, 60, 150, 60"
+        BackgroundColor="BlueViolet"></Label>
+        <Label Text="Третья метка"
+        AbsoluteLayout.LayoutBounds="60, 100"
+        ></Label>
+        <!-- AbsoluteLayout.LayoutFlags="PositionProportional" - Значения x и y будут интерпретированы как пропорциональные,
+        а значения размера интерпретируются как абсолютные. -->
+        <Label Text="Четвертая метка"
+        AbsoluteLayout.LayoutFlags="PositionProportional"
+        AbsoluteLayout.LayoutBounds="0, 0.5, 150, 50"
+        BackgroundColor="DarkMagenta"></Label>
+        <Label Text="Пятая метка"
+        AbsoluteLayout.LayoutFlags="PositionProportional"
+        AbsoluteLayout.LayoutBounds="0.1, 1, 100, 40"
+        BackgroundColor="DeepPink"></Label>
+    </AbsoluteLayout>
+</ContentPage>
